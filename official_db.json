@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:00:16+09:00",
+  "updated_at": "2026-12-15T15:00:11+09:00",
   "records": [
     {
       "type": "住宅宿泊事業",
@@ -11725,14 +11725,14 @@
       "status": "OK",
       "pdf_url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/013/508/08103.pdf",
       "records": 272,
-      "seconds": 1.7
+      "seconds": 2.3
     },
     {
       "kind": "ryokan",
       "status": "OK",
       "pdf_url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/013/507/r811.pdf",
       "records": 480,
-      "seconds": 2.3
+      "seconds": 3.1
     }
   ]
 }
