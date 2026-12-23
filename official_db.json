@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:12:26+09:00",
+  "updated_at": "2026-12-23T00:32:37+09:00",
   "records": [
     {
       "type": "住宅宿泊事業",
@@ -12545,7 +12545,7 @@
       "status": "OK",
       "pdf_url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/013/507/r811.pdf",
       "records": 480,
-      "seconds": 2.1
+      "seconds": 1.9
     }
   ]
 }
